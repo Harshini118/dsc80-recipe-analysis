@@ -1,0 +1,372 @@
+{
+  "run_utc": "2026-12-15T10:11:04.088412+00:00",
+  "mode": "official course data",
+  "dependencies": {
+    "duckdb": "2.0.1",
+    "pandas": "3.1.2"
+  },
+  "sources": {
+    "RAW_recipes.csv": {
+      "sha256": "6e66238e6c8f581d5f2d24f9cd4db80a77dc58cce5d915a6ec860185ce29fbbc",
+      "bytes": 110646747
+    },
+    "interactions.csv": {
+      "sha256": "cd88c461e45e53c1b18316d923dcaa654e59eb5c90de34fc5c0331fdb5e4af46",
+      "bytes": 228304841
+    }
+  },
+  "column_profiles": {
+    "raw_recipes": [
+      {
+        "column": "name",
+        "raw_type": "VARCHAR",
+        "missing": 1
+      },
+      {
+        "column": "id",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "minutes",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "contributor_id",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "submitted",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "tags",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "nutrition",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "n_steps",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "steps",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "description",
+        "raw_type": "VARCHAR",
+        "missing": 70
+      },
+      {
+        "column": "ingredients",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "n_ingredients",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      }
+    ],
+    "raw_interactions": [
+      {
+        "column": "user_id",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "recipe_id",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "date",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "rating",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "review",
+        "raw_type": "VARCHAR",
+        "missing": 169
+      }
+    ]
+  },
+  "typed_schemas": {
+    "recipes": [
+      [
+        "recipe_id",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "name",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "minutes",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "n_ingredients",
+        "INTEGER",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "n_steps",
+        "INTEGER",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "submitted",
+        "DATE",
+        "YES",
+        null,
+        null,
+        null
+      ]
+    ],
+    "interactions": [
+      [
+        "user_id",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "recipe_id",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "interaction_date",
+        "DATE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "raw_rating",
+        "DOUBLE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "rating",
+        "DOUBLE",
+        "YES",
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "exports": {
+    "recipe_metrics": {
+      "rows": 83782,
+      "sha256": "c1b9a4619effd79948a70ff52c93ca0e3c3c60d80315cd921f8330fe57e5364f"
+    },
+    "segment_metrics": {
+      "rows": 5,
+      "sha256": "a53f0adc8d3a2f2a6e8b7900a15e2069c4cb1b7dae3fbcad04cd18ad851586df"
+    },
+    "dashboard_kpis": {
+      "rows": 1,
+      "sha256": "b4285acde5119a084867e0bcd04f9d5d94173065940f05ed1ce766b9401a7ba6"
+    },
+    "rating_distribution": {
+      "rows": 6,
+      "sha256": "5eb69def589f7deeebc3180eb60cc58489ad6390cf8ffd4a0a3b684a69efbd67"
+    }
+  },
+  "kpis": {
+    "total_recipes": 83782.0,
+    "total_source_interactions": 731927.0,
+    "matched_interactions": 234428.0,
+    "unmatched_interactions": 497499.0,
+    "avg_recipe_rating": 4.625363316968487,
+    "missing_rating_count": 2609.0,
+    "missing_rating_pct": 3.114034040724738,
+    "valid_rating_count": 219393.0,
+    "interaction_weighted_rating": 4.679866723186246
+  },
+  "segment_spread": 0.08552427234177795,
+  "checks": [
+    {
+      "check": "Source identity: RAW_recipes.csv",
+      "status": "PASS",
+      "detail": "6e66238e6c8f581d5f2d24f9cd4db80a77dc58cce5d915a6ec860185ce29fbbc"
+    },
+    {
+      "check": "Source identity: interactions.csv",
+      "status": "PASS",
+      "detail": "cd88c461e45e53c1b18316d923dcaa654e59eb5c90de34fc5c0331fdb5e4af46"
+    },
+    {
+      "check": "Original recipes row count",
+      "status": "PASS",
+      "detail": "observed=83,782; reference=83,782"
+    },
+    {
+      "check": "Original interactions row count",
+      "status": "PASS",
+      "detail": "observed=731,927; reference=731,927"
+    },
+    {
+      "check": "Recipe IDs unique and nonmissing",
+      "status": "PASS",
+      "detail": "83,782 recipes"
+    },
+    {
+      "check": "Full-row duplicates: raw_recipes",
+      "status": "PASS",
+      "detail": "0 duplicate rows; no automatic deduplication"
+    },
+    {
+      "check": "Full-row duplicates: raw_interactions",
+      "status": "PASS",
+      "detail": "0 duplicate rows; no automatic deduplication"
+    },
+    {
+      "check": "Required recipe features complete and nonnegative",
+      "status": "PASS",
+      "detail": "minutes, n_ingredients, n_steps"
+    },
+    {
+      "check": "Interaction identifiers and dates complete",
+      "status": "PASS",
+      "detail": "731,927 rows inspected"
+    },
+    {
+      "check": "Rating domain",
+      "status": "PASS",
+      "detail": "Only integer ratings 0 through 5 or missing permitted"
+    },
+    {
+      "check": "Zero ratings converted, positive ratings preserved",
+      "status": "PASS",
+      "detail": "zero ratings=51,832"
+    },
+    {
+      "check": "Repeated user/recipe pairs",
+      "status": "INFO",
+      "detail": "0 pairs; retained, not assumed duplicates"
+    },
+    {
+      "check": "SQL vs pandas: every recipe",
+      "status": "PASS",
+      "detail": "83,782 rows; numeric tolerance 1e-12; nulls included"
+    },
+    {
+      "check": "SQL vs pandas: all segment metrics",
+      "status": "PASS",
+      "detail": "5 rows; numeric tolerance 1e-12; nulls included"
+    },
+    {
+      "check": "Interaction join reconciles without fanout",
+      "status": "PASS",
+      "detail": "234,428 matched + 497,499 outside recipe subset = 731,927 source rows"
+    },
+    {
+      "check": "Recipe join retains one row per recipe",
+      "status": "PASS",
+      "detail": "83,782 rows"
+    },
+    {
+      "check": "Missing means exactly no valid ratings",
+      "status": "PASS",
+      "detail": "2,609 missing recipe averages"
+    },
+    {
+      "check": "All recipes assigned an original segment",
+      "status": "PASS",
+      "detail": "Original pd.cut excludes n_ingredients=0; never silently include it"
+    },
+    {
+      "check": "Every segment boundary, zero, negative and null",
+      "status": "PASS",
+      "detail": "[(None, 'Unclassified'), (-1, 'Unclassified'), (0, 'Unclassified'), (1, '0-5'), (5, '0-5'), (6, '6-10'), (10, '6-10'), (11, '11-15'), (15, '11-15'), (16, '16-20'), (20, '16-20'), (21, '20+'), (100, '20+')]"
+    },
+    {
+      "check": "Global KPI means and missingness reconcile",
+      "status": "PASS",
+      "detail": "mean=4.625363316968; missing=2,609 (3.114034041%)"
+    },
+    {
+      "check": "Missing-rating breakdown",
+      "status": "INFO",
+      "detail": "1 recipes with no interactions; 2,608 with interactions but no valid star ratings"
+    },
+    {
+      "check": "Preparation-time outliers retained",
+      "status": "INFO",
+      "detail": "1 zero-minute recipes; 588 over 1 day; maximum=1,051,200 minutes"
+    },
+    {
+      "check": "Distribution conserves all recipes",
+      "status": "PASS",
+      "detail": "Includes a separate Missing bin"
+    },
+    {
+      "check": "Export round-trip: recipe_metrics",
+      "status": "PASS",
+      "detail": "83,782 rows; numeric tolerance 1e-12; nulls included"
+    },
+    {
+      "check": "Export round-trip: segment_metrics",
+      "status": "PASS",
+      "detail": "5 rows; numeric tolerance 1e-12; nulls included"
+    },
+    {
+      "check": "Export round-trip: dashboard_kpis",
+      "status": "PASS",
+      "detail": "1 rows; numeric tolerance 1e-12; nulls included"
+    },
+    {
+      "check": "Export round-trip: rating_distribution",
+      "status": "PASS",
+      "detail": "6 rows; numeric tolerance 1e-12; nulls included"
+    }
+  ],
+  "passed": 24,
+  "failed": 0
+}

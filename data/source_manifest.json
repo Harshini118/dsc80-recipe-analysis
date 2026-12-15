@@ -1,0 +1,17 @@
+{
+  "source_page": "https://dsc80.com/proj04/recipes-and-ratings/",
+  "folder": "https://drive.google.com/drive/folders/15965zA-g3QbfFqEIzLzk5ICPn4yGzHmr",
+  "retrieved": "2026-12-03",
+  "files": {
+    "RAW_recipes.csv": {
+      "rows": 83782,
+      "bytes": 110646747,
+      "sha256": "6e66238e6c8f581d5f2d24f9cd4db80a77dc58cce5d915a6ec860185ce29fbbc"
+    },
+    "interactions.csv": {
+      "rows": 731927,
+      "bytes": 228304841,
+      "sha256": "cd88c461e45e53c1b18316d923dcaa654e59eb5c90de34fc5c0331fdb5e4af46"
+    }
+  }
+}

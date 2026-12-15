@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "database_sha256": "5db1d2d8566d5f614d9751953fe3d439e2aaa6a4b6b0336075216a002091240d",
+  "method_status": "KS and models follow recovered code; permutation tests use explicit seeds and positional assignment.",
+  "ks": {
+    "statistic": 0.005733374344062292,
+    "p_value": 0.5912399325025275,
+    "simple_n": 54092,
+    "complex_n": 27081,
+    "caution": "Ratings have many ties; the standard KS continuous-distribution p-value is approximate here. Failure to reject is not proof of equivalence."
+  },
+  "missingness": {
+    "observed_difference": 0.25422661366086885,
+    "permutations": 1000,
+    "extreme_count": 0,
+    "p_value": 0.000999000999000999,
+    "convention": "Two-sided; (extreme+1)/(permutations+1), unlike unseeded historical code."
+  },
+  "baseline": {
+    "train_rows": 64938,
+    "test_rows": 16235,
+    "rmse": 0.6358788185630244,
+    "train_mean_benchmark_rmse": 0.6358548769469478
+  },
+  "final": {
+    "train_rows": 64937,
+    "test_rows": 16235,
+    "rmse": 0.6312143440753374,
+    "train_mean_benchmark_rmse": 0.6314027688192817,
+    "best_params": {
+      "model__fit_intercept": true
+    }
+  },
+  "fairness": {
+    "simple_rmse": 0.6383065338902397,
+    "complex_rmse": 0.6168913860546664,
+    "observed_gap": 0.0214151478355733,
+    "extreme_count": 105,
+    "permutations": 500,
+    "p_value": 0.21157684630738524,
+    "caution": "Corrected positional permutation; historical code aligns reset labels to nonconsecutive test indices. This tests one error-gap definition, not universal fairness."
+  },
+  "model_comparison_caution": "Original baseline and final models use different eligible rows because zero minutes makes steps_per_minute undefined. Their RMSE difference is not a controlled improvement estimate."
+}

@@ -1,0 +1,187 @@
+{
+  "raw": {
+    "raw_recipes": [
+      {
+        "column": "name",
+        "raw_type": "VARCHAR",
+        "missing": 1
+      },
+      {
+        "column": "id",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "minutes",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "contributor_id",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "submitted",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "tags",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "nutrition",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "n_steps",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "steps",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "description",
+        "raw_type": "VARCHAR",
+        "missing": 70
+      },
+      {
+        "column": "ingredients",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "n_ingredients",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      }
+    ],
+    "raw_interactions": [
+      {
+        "column": "user_id",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "recipe_id",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "date",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "rating",
+        "raw_type": "VARCHAR",
+        "missing": 0
+      },
+      {
+        "column": "review",
+        "raw_type": "VARCHAR",
+        "missing": 169
+      }
+    ]
+  },
+  "typed": {
+    "recipes": [
+      [
+        "recipe_id",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "name",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "minutes",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "n_ingredients",
+        "INTEGER",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "n_steps",
+        "INTEGER",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "submitted",
+        "DATE",
+        "YES",
+        null,
+        null,
+        null
+      ]
+    ],
+    "interactions": [
+      [
+        "user_id",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "recipe_id",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "interaction_date",
+        "DATE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "raw_rating",
+        "DOUBLE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "rating",
+        "DOUBLE",
+        "YES",
+        null,
+        null,
+        null
+      ]
+    ]
+  }
+}

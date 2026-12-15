@@ -1,0 +1,358 @@
+{
+  "1": [
+    [
+      {
+        "recipe_id": 486496,
+        "name": "bacon lattice tomato muffins  rsc",
+        "n_ingredients": 11,
+        "avg_rating": 5.0,
+        "valid_rating_count": 192
+      },
+      {
+        "recipe_id": 474520,
+        "name": "company s coming mashed potatoes",
+        "n_ingredients": 12,
+        "avg_rating": 5.0,
+        "valid_rating_count": 95
+      },
+      {
+        "recipe_id": 515167,
+        "name": "simply irresistible tropical potato salad  sp5",
+        "n_ingredients": 5,
+        "avg_rating": 5.0,
+        "valid_rating_count": 73
+      },
+      {
+        "recipe_id": 495275,
+        "name": "peppered buffalo ranch shrimp pizza  rsc",
+        "n_ingredients": 13,
+        "avg_rating": 5.0,
+        "valid_rating_count": 64
+      },
+      {
+        "recipe_id": 524863,
+        "name": "ragu shuka  ragu",
+        "n_ingredients": 12,
+        "avg_rating": 5.0,
+        "valid_rating_count": 49
+      },
+      {
+        "recipe_id": 495124,
+        "name": "warm roasted root vegetable and chicken salad  rsc",
+        "n_ingredients": 9,
+        "avg_rating": 5.0,
+        "valid_rating_count": 46
+      },
+      {
+        "recipe_id": 514605,
+        "name": "animal style skillet potatoes  sp5",
+        "n_ingredients": 5,
+        "avg_rating": 5.0,
+        "valid_rating_count": 46
+      },
+      {
+        "recipe_id": 517863,
+        "name": "a1b bacon burger bites on white polenta cakes  a1",
+        "n_ingredients": 13,
+        "avg_rating": 5.0,
+        "valid_rating_count": 44
+      },
+      {
+        "recipe_id": 475446,
+        "name": "shrimp nicoise quiche",
+        "n_ingredients": 14,
+        "avg_rating": 5.0,
+        "valid_rating_count": 40
+      },
+      {
+        "recipe_id": 487111,
+        "name": "back porch bayou shrimp   corn  rsc",
+        "n_ingredients": 16,
+        "avg_rating": 5.0,
+        "valid_rating_count": 40
+      }
+    ]
+  ],
+  "2": [
+    [
+      {
+        "source_interactions": 731927,
+        "matched_interactions": 234428.0,
+        "unmatched_interactions": 497499
+      }
+    ]
+  ],
+  "3": [
+    []
+  ],
+  "4": [
+    [
+      {
+        "ingredient_group": "0-5",
+        "recipe_count": 14164,
+        "rated_recipes": 13719,
+        "missing_recipes": 445.0,
+        "mean_recipe_rating": 4.6481659105
+      },
+      {
+        "ingredient_group": "6-10",
+        "recipe_count": 41623,
+        "rated_recipes": 40373,
+        "missing_recipes": 1250.0,
+        "mean_recipe_rating": 4.6166803186
+      },
+      {
+        "ingredient_group": "11-15",
+        "recipe_count": 22810,
+        "rated_recipes": 22103,
+        "missing_recipes": 707.0,
+        "mean_recipe_rating": 4.6229622225
+      },
+      {
+        "ingredient_group": "16-20",
+        "recipe_count": 4502,
+        "rated_recipes": 4333,
+        "missing_recipes": 169.0,
+        "mean_recipe_rating": 4.6348806674
+      },
+      {
+        "ingredient_group": "20+",
+        "recipe_count": 683,
+        "rated_recipes": 645,
+        "missing_recipes": 38.0,
+        "mean_recipe_rating": 4.702204591
+      }
+    ]
+  ],
+  "5": [
+    [
+      {
+        "ingredient_group": "0-5",
+        "mean_recipe_rating": 4.6481659105,
+        "interaction_weighted_rating": 4.7116001604
+      },
+      {
+        "ingredient_group": "11-15",
+        "mean_recipe_rating": 4.6229622225,
+        "interaction_weighted_rating": 4.6784390861
+      },
+      {
+        "ingredient_group": "16-20",
+        "mean_recipe_rating": 4.6348806674,
+        "interaction_weighted_rating": 4.6851479722
+      },
+      {
+        "ingredient_group": "20+",
+        "mean_recipe_rating": 4.702204591,
+        "interaction_weighted_rating": 4.7785598267
+      },
+      {
+        "ingredient_group": "6-10",
+        "mean_recipe_rating": 4.6166803186,
+        "interaction_weighted_rating": 4.6668853236
+      }
+    ]
+  ],
+  "6": [
+    [
+      {
+        "reason": "No interactions",
+        "recipes": 1
+      },
+      {
+        "reason": "No valid stars",
+        "recipes": 2608
+      }
+    ]
+  ],
+  "7": [
+    [
+      {
+        "recipe_id": 505477,
+        "name": "skinny chunky monkey cookies",
+        "avg_rating": 2.1333333333,
+        "valid_rating_count": 15
+      },
+      {
+        "recipe_id": 507069,
+        "name": "jersey disco fries",
+        "avg_rating": 2.4,
+        "valid_rating_count": 10
+      },
+      {
+        "recipe_id": 475210,
+        "name": "texas style barbecued beef brisket",
+        "avg_rating": 2.5,
+        "valid_rating_count": 12
+      },
+      {
+        "recipe_id": 512584,
+        "name": "spicy whole roasted cauliflower",
+        "avg_rating": 2.5,
+        "valid_rating_count": 12
+      },
+      {
+        "recipe_id": 520968,
+        "name": "easy no yeast homemade dinner rolls",
+        "avg_rating": 2.5625,
+        "valid_rating_count": 16
+      },
+      {
+        "recipe_id": 328184,
+        "name": "sue s super easy halloween candy corn fudge",
+        "avg_rating": 2.6,
+        "valid_rating_count": 10
+      },
+      {
+        "recipe_id": 475262,
+        "name": "healthy applesauce pancakes with no sugar added",
+        "avg_rating": 2.8,
+        "valid_rating_count": 10
+      },
+      {
+        "recipe_id": 382085,
+        "name": "olive garden ravioli di portobello   portabella mushroom ravioli",
+        "avg_rating": 3.0,
+        "valid_rating_count": 20
+      },
+      {
+        "recipe_id": 487003,
+        "name": "french apple cake cook s illustrated",
+        "avg_rating": 3.0714285714,
+        "valid_rating_count": 14
+      },
+      {
+        "recipe_id": 375027,
+        "name": "el pollo loco chicken",
+        "avg_rating": 3.0909090909,
+        "valid_rating_count": 11
+      },
+      {
+        "recipe_id": 294059,
+        "name": "flourless brownies  sugar free  low carb",
+        "avg_rating": 3.1904761905,
+        "valid_rating_count": 21
+      },
+      {
+        "recipe_id": 396951,
+        "name": "pancakes for one or two",
+        "avg_rating": 3.2,
+        "valid_rating_count": 10
+      },
+      {
+        "recipe_id": 322859,
+        "name": "dangerous mug cake",
+        "avg_rating": 3.3,
+        "valid_rating_count": 10
+      },
+      {
+        "recipe_id": 323458,
+        "name": "savoury ricotta snacks",
+        "avg_rating": 3.3,
+        "valid_rating_count": 10
+      },
+      {
+        "recipe_id": 466513,
+        "name": "panera mac   cheese",
+        "avg_rating": 3.3,
+        "valid_rating_count": 10
+      },
+      {
+        "recipe_id": 454896,
+        "name": "now that s a crock of mac   cheese",
+        "avg_rating": 3.3076923077,
+        "valid_rating_count": 13
+      },
+      {
+        "recipe_id": 475145,
+        "name": "yellow cake in a mug",
+        "avg_rating": 3.3571428571,
+        "valid_rating_count": 14
+      },
+      {
+        "recipe_id": 339696,
+        "name": "3 minute chocolate cake in a cup",
+        "avg_rating": 3.3846153846,
+        "valid_rating_count": 13
+      },
+      {
+        "recipe_id": 328252,
+        "name": "coffee mug cake",
+        "avg_rating": 3.4,
+        "valid_rating_count": 10
+      },
+      {
+        "recipe_id": 309848,
+        "name": "vanilla sponge cake  gluten  dairy  nut and egg free",
+        "avg_rating": 3.4117647059,
+        "valid_rating_count": 17
+      },
+      {
+        "recipe_id": 464220,
+        "name": "steak n shake chili",
+        "avg_rating": 3.4285714286,
+        "valid_rating_count": 14
+      },
+      {
+        "recipe_id": 477124,
+        "name": "mccormick s meatloaf seasoning mix",
+        "avg_rating": 3.4545454545,
+        "valid_rating_count": 11
+      }
+    ],
+    [
+      {
+        "qualifying_recipes": 22
+      }
+    ]
+  ],
+  "8": [
+    [
+      {
+        "exercise_group": "Complex",
+        "recipes": 27995,
+        "mean_recipe_rating": 4.6267565414,
+        "missing_rating_pct": 3.2648687266
+      },
+      {
+        "exercise_group": "Simple",
+        "recipes": 55787,
+        "mean_recipe_rating": 4.6246658033,
+        "missing_rating_pct": 3.0383422661
+      }
+    ]
+  ],
+  "9": [
+    [
+      {
+        "source_rows": 731927,
+        "zero_ratings": 51832,
+        "missing_raw_ratings": 0,
+        "valid_ratings": 680095
+      }
+    ],
+    [
+      {
+        "matched_rows": 234428,
+        "zero_ratings": 15035,
+        "missing_raw_ratings": 0,
+        "valid_ratings": 219393
+      }
+    ]
+  ],
+  "10": [
+    [
+      {
+        "ingredient_group": "20+",
+        "missing_rating_count": 38.0,
+        "recipe_count": 683,
+        "missing_rating_pct": 5.5636896047
+      }
+    ],
+    [
+      {
+        "segment_rating_spread": 0.0855242723
+      }
+    ]
+  ]
+}
